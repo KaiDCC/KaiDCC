@@ -71,10 +71,10 @@ Tenho interesse especial em **React**, **Python**, **FastAPI**, **bancos de dado
 
 ## 🧠 Experiências e conhecimentos
 
-Desenvolvimento FullStack | APIs REST | Autenticação com Token | JWT
-Integrações Fiscais | Certificado Digital A1 | Assinatura Digital
-Automação com Selenium | Tratamento de Dados | Relatórios Automatizados
-MongoDB | SQLite | SQL Anywhere
+Desenvolvimento FullStack | APIs REST | Autenticação com Token | JWT | 
+Integrações Fiscais | Certificado Digital A1 | Assinatura Digital | 
+Automação com Selenium | Tratamento de Dados | Relatórios Automatizados | 
+MongoDB | SQLite | SQL Anywhere |
 AWS S3 | AWS EC2 | AWS Lambda | Docker | Linux
 
 ---
