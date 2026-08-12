@@ -1,15 +1,17 @@
-# Olá! Eu sou a Kailane Cassiolato 👋
+# Olá! Eu sou a Kailane Cassiolato 
 
-## 👩‍💻 Desenvolvedora FullStack
+## Desenvolvedora FullStack
 
 Me chamo **Kailane Del Conti Cassiolato**, tenho 23 anos e sou natural do Paraná.  
 Sou formada em **Análise e Desenvolvimento de Sistemas** e atuo com desenvolvimento web, automações, integrações com APIs, bancos de dados e soluções digitais voltadas para problemas reais.
 
 Tenho interesse especial em **React**, **Python**, **FastAPI**, **bancos de dados**, **cloud AWS**, automações e integrações entre sistemas.
 
+**Portfólio:** [Acesse meu portfólio](https://portfolio-kailane.netlify.app/)
+
 ---
 
-## 🚀 Principais habilidades
+## Principais habilidades
 
 - Desenvolvimento de aplicações **FullStack**
 - Criação e consumo de **APIs REST**
@@ -22,7 +24,7 @@ Tenho interesse especial em **React**, **Python**, **FastAPI**, **bancos de dado
 
 ---
 
-## 🤖 Linguagens e Tecnologias
+## Linguagens e Tecnologias
 
 ### Front-end
 <p align="left">
@@ -69,7 +71,7 @@ Tenho interesse especial em **React**, **Python**, **FastAPI**, **bancos de dado
 
 ---
 
-## 🧠 Experiências e conhecimentos
+## Experiências e conhecimentos
 
 Desenvolvimento FullStack | APIs REST | Autenticação com Token | JWT | 
 Integrações Fiscais | Certificado Digital A1 | Assinatura Digital | 
